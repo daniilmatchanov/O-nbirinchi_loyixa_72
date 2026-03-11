@@ -1,0 +1,63 @@
+.icon-car{
+    color : red;
+}
+.a1{
+    color : green;
+    display: inline-block;
+    border: solid 1px black;
+
+}
+.b1{
+    color : blue;
+    display: inline-block;
+    border: solid 1px black;
+    color: chartreuse;
+}
+.d1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: cyan;
+}
+.e1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: magenta;
+}
+.f1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: yellow;
+}
+.g1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: gray;
+}
+.h1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: lightgray;
+}
+.i1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: darkgray;
+}
+.j1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: white;
+}
+.k1{
+    color : black;
+    display: inline-block;
+    border: solid 1px black;
+    color: black;
+}
